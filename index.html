@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Nadya Sri Ramadhani - Portfolio</title>
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- HEADER SECTION -->
+    <header class="header">
+        <a href="#Home" class="logo">NSR</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Journey">Journey</a>
+            <a href="#Achievements">Achievements</a>
+            <a href="#Project">Projects</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Theme Settings -->
+<div class="theme-setting">
+    <button class="setting-btn" id="settingBtn">
+        <i class="bx bx-cog"></i>
+    </button>
+
+    <div class="theme-panel" id="themePanel">
+        <p>Theme Color</p>
+
+        <div class="theme-colors">
+            <button class="color-btn purple active" data-color="purple"></button>
+            <button class="color-btn blue" data-color="blue"></button>
+            <button class="color-btn green" data-color="green"></button>
+            <button class="color-btn orange" data-color="orange"></button>
+        </div>
+    </div>
+</div>
+
+    <!-- Home Section -->
+
+    <section id="Home" class="Home">
+        <div class="Home-img reveal-right delay-1">
+            <img src="Asset/foto-nadya.jpeg" alt="Profile Image">
+        </div>
+        <div class="Home-content reveal-left">
+            <h3>Hello</h3>
+            <h1> I'm Nadya Sri Ramadhani</h1>
+            <h3> And I'm a <span class="typing-role" >Web Developer</span></h3>
+            <p>A personal portfolio that highlights my learning journey, academic projects, organizational experiences, and passion for technology and data.</p>
+            <div class="home-buttons">
+            <a href="Asset\CV NADYA SRI RAMADHANI(1).pdf" class="btn" download>Download CV</a>
+            <a href="#Contact" class="btn btn-contact">Contact Me</a>
+            </div>
+        </div>
+        </div>
+              
+    </section>
+
+    <!-- Tentang Section -->
+  <!-- Tentang Section -->
+<section id="About" class="about">
+    <div class="about-container">
+
+        <!-- Left Content -->
+        <div class="about-text reveal left">
+            <span class="about-badge">Information Systems Student</span>
+            <h2>About <span>Me</span></h2>
+
+            <div class="about-line">
+                <p>
+                    An active undergraduate of Information Systems student with a strong interest in information technology, statistics, data analysis, management, and interdisciplinary studies. Experienced as a treasurer, steering committee member, and teaching assistant, while actively participating in statistics, mathematics, and biology competitions. Highly motivated to keep learning and committed to contributing to both academic and non-academic projects.
+                </p>
+            </div>
+
+            <div class="about-highlights">
+                <div class="highlight-box">
+                    <div class="highlight-icon">
+                        <i class="bx bx-star"></i>
+                    </div>
+                    <div class="highlight-text">
+                        <h3>3+</h3>
+                        <h4>Organizational Roles</h4>
+                        <p>Treasurer, Steering Committee, Teaching Assistant</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box reveal-zoom">
+                    <div class="highlight-icon">
+                        <i class="bx bxs-graduation"></i>
+                    </div>
+                    <div class="highlight-text">
+                        <h3>4.00</h3>
+                        <h4>Current GPA</h4>
+                        <p>Consistent academic performance</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box">
+                    <div class="highlight-icon">
+                        <i class="bx bx-trophy"></i>
+                    </div>
+                    <div class="highlight-text">
+                        <h3>Multi</h3>
+                        <h4>Competition Fields</h4>
+                        <p>Statistics, Mathematics, Biology</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="about-image  reveal-right delay-1">
+            <div class="polaroid-frame">
+                <img src="Asset/foto-nadya.jpeg" alt="About Me Photo">
+                <p>Nadya Sri Ramadhani</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Skills Section -->
+    <section id="Skills" class="Skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="Skills-container">
+
+        <div class="Skills-box " onclick="toggleSkill(this)">
+            <i class="bx bx-code-alt"></i>
+            <h3>Web Development</h3>
+            <p>Sedang Belajar</p>
+
+            <div class="skill-progress">
+                <div class="skill-info">
+                    <span>Progress</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 65%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="Skills-box " onclick="toggleSkill(this)">
+            <i class="bx bxs-data"></i>
+            <h3>Data Analysis</h3>
+            <p>Sedang Belajar</p>
+
+            <div class="skill-progress">
+                <div class="skill-info">
+                    <span>Progress</span>
+                    <span>70%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 70%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="Skills-box" onclick="toggleSkill(this)">
+            <i class="bx bx-palette"></i>
+            <h3>UI/UX Design</h3>
+            <p>Sedang Belajar</p>
+
+            <div class="skill-progress">
+                <div class="skill-info">
+                    <span>Progress</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="Skills-box" onclick="toggleSkill(this)">
+            <i class="bx bxl-microsoft"></i>
+            <h3>Microsoft Office</h3>
+            <p>Sedang Belajar</p>
+
+            <div class="skill-progress">
+                <div class="skill-info">
+                    <span>Progress</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="Skills-box" onclick="toggleSkill(this)">
+            <i class="bx bxs-microphone"></i>
+            <h3>Public Speaking</h3>
+            <p>Menguasai dengan Baik</p>
+
+            <div class="skill-progress">
+                <div class="skill-info">
+                    <span>Progress</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 90%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="Skills-box" onclick="toggleSkill(this)">
+            <i class="bx bx-book-reader"></i>
+            <h3>Knowledge Sharing</h3>
+            <p>Menguasai dengan Baik</p>
+
+            <div class="skill-progress">
+                <div class="skill-info">
+                    <span>Progress</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 90%;"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    
+    <!-- Journey Section -->
+    <section id="Journey" class="journey">
+    <h2 class="heading">My <span>Journey</span></h2>
+
+    <div class="grid-perjalanan">
+
+        <!-- Education Column -->
+        <div class="kolom-pendidikan">
+            <h3>Education</h3>
+
+            <div class="timeline-pendidikan">
+
+                <article class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+                        <h3>Bachelor of Information Systems</h3>
+                        <p>UNIVERSITAS INTERNASIONAL SEMEN INDONESIA</p>
+                        <span class="timeline-date"><strong>2024 - Present</strong></span>
+                        <p>Gresik, Jawa Timur, Indonesia</p>
+
+                        <ul>
+                            <li><p>GPA: 4.00</p></li>
+                            <li><p>Awardee of Semen Indonesia Scholarship 2024 - 2028</p></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+                        <h3>Math and Science</h3>
+                        <p>SMAN 1 BAURENO</p>
+                        <span class="timeline-date"><strong>2021 - 2024</strong></span>
+                        <p>Bojonegoro, Jawa Timur, Indonesia</p>
+
+                        <ul>
+                            <li><p>Score: 91</p></li>
+                            <li><p>Outstanding Student 2024</p></li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <!-- Organizational Experience Column -->
+        <div class="kolom-organisasi">
+            <h3>Organizational Experience</h3>
+
+            <article class="card-organisasi reveal-right">
+                <p>Treasurer</p>
+                <p><strong>2025 - Present</strong></p>
+                <p>Himpunan Mahasiswa Sistem Informasi Universitas Internasional Semen Indonesia</p>
+            </article>
+
+            <article class="card-organisasi reveal-right">
+                <p>Steering Committee Staff</p>
+                <p><strong>2025 - Present</strong></p>
+                <p>Information System Memorable Exhibition 7.0</p>
+            </article>
+
+            <article class="card-organisasi reveal-right">
+                <p>Teaching Assistant</p>
+                <p><strong>Present</strong></p>
+                <p>Course: Requirement Software Engineering & Database Systems</p>
+            </article>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Achievement Section -->
+    <section id="Achievements" class="achievements">
+    <h2 class="heading">My <span>Achievements</span></h2>
+
+    <div class="grid-achievements">
+
+        <details class="card-achievement reveal delay-1">
+            <summary>
+                <span>Juara Harapan 1 Jawa Timur</span>
+                <small>Mathematics Competition</small>
+            </summary>
+
+            <div class="achievement-content">
+                <h4>Juara Harapan 1 Jawa Timur bidang Matematika dalam Kompetisi Sains Siswa Indonesia Tingkat Nasional Jenjang SMA/MA/SMK Sederajat</h4>
+                <p><strong>Penyelenggara:</strong> Garuda Sains Indonesia</p>
+                <p><strong>Year:</strong> 2022</p>
+
+                <button class="btn-certificate" onclick="openCertificate('Asset/piagam1.jpeg')">
+                    View Certificate
+                </button>
+            </div>
+        </details>
+
+        <details class="card-achievement reveal delay-1">
+            <summary>
+                <span>Peraih Medali Emas</span>
+                <small>Biology Olympiad</small>
+            </summary>
+
+            <div class="achievement-content">
+                <h4>Peraih Medali Emas bidang Biologi dalam Olimpiade Biologi Nasional tingkat SMA/MA/SMK Sederajat</h4>
+                <p><strong>Penyelenggara:</strong> Garuda Sains Indonesia</p>
+                <p><strong>Year:</strong> 2022</p>
+
+                <button class="btn-certificate" onclick="openCertificate('Asset/piagam2.jpeg')">
+                    View Certificate
+                </button>
+            </div>
+        </details>
+
+        <details class="card-achievement reveal delay-1">
+            <summary>
+                <span>Peraih Medali Perak</span>
+                <small>Mathematics Olympiad</small>
+            </summary>
+
+            <div class="achievement-content">
+                <h4>Peraih Medali Perak bidang Matematika dalam Olimpiade Sains Indonesia-Hardiknas Nasional tingkat SMA/MA/SMK Sederajat</h4>
+                <p><strong>Penyelenggara:</strong> Yayasan Pusat Prestasi Indonesia</p>
+                <p><strong>Year:</strong> 2022</p>
+
+                <button class="btn-certificate" onclick="openCertificate('Asset/piagam3.jpeg')">
+                    View Certificate
+                </button>
+            </div>
+        </details>
+
+    </div>
+</section>
+
+<!-- Certificate Modal -->
+<div class="certificate-modal" id="certificateModal">
+    <div class="certificate-box">
+        <button class="close-certificate" onclick="closeCertificate()">×</button>
+        <img id="certificateImage" src="" alt="Certificate Preview">
+    </div>
+</div>
+  
+    <!-- Project Section -->
+    <section id="Project" class="project">
+    <div class="project-box">
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="wrapper">
+
+            <div class="project-item reveal-zoom delay-1">
+                <div class="project-image">
+                    <img src="Asset\Arithmora Math Game.png" alt="Preview of Arithmetic Game Project">
+                    <div class="project-overlay">
+                        <button onclick="openProjectModal('arithmora')" class="view-project-btn">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <h3>Arithmora MathGame Project</h3>
+                <p>An interactive web-based mathematics educational game designed to enhance children's mental calculation speed and basic arithmetic skills.</p>
+            </div>
+
+            <div class="project-item reveal-zoom delay-2">
+                <div class="project-image">
+                    <img src="Asset\DOKUMEN SRS (2).png" alt="Preview of Repository System SRS Document">
+                    <div class="project-overlay">
+                        <button onclick="openProjectModal('srs')" class="view-project-btn">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <h3>Repository System SRS Document</h3>
+                <p>A comprehensive Software Requirements Specification document for an institutional repository system.</p>
+            </div>
+
+            <div class="project-item reveal-zoom delay-3">
+                <div class="project-image">
+                    <img src="Asset\Dashboard-Zara.png" alt="Preview of Zara Dashboard">
+                    <div class="project-overlay">
+                        <button onclick="openProjectModal('zara')" class="view-project-btn">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <h3>Zara Dashboard</h3>
+                <p>An interactive data visualization project analyzing Zara's global retail sales, sales trends, and regional profit margins.</p>
+            </div>
+
+            <div class="project-item reveal-zoom delay-4">
+                <div class="project-image">
+                    <img src="Asset/Modul SPSS.png" alt="Preview of SPSS Statistics Practical Module">
+                    <div class="project-overlay">
+                        <button onclick="openProjectModal('spss')" class="view-project-btn">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <h3>SPSS Statistics Practical Module</h3>
+                <p>A step-by-step practical guidebook for statistical data processing using SPSS software.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Project Detail Modal -->
+<div class="project-modal" id="projectModal">
+    <div class="project-modal-box">
+        <button class="close-project-modal" onclick="closeProjectModal()">×</button>
+
+        <img id="projectModalImage" src="" alt="Project Preview">
+
+        <div class="project-modal-content">
+            <span id="projectModalTag"></span>
+            <h3 id="projectModalTitle"></h3>
+            <p id="projectModalDesc"></p>
+
+            <ul id="projectModalList"></ul>
+        </div>
+    </div>
+</div>
+
+    <!-- Contact Section -->
+<section id="Contact" class="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <div class="contact-container">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+
+            <div class="contact-card reveal-left">
+                <div class="contact-icon">
+                    <i class="bx bxs-envelope"></i>
+                </div>
+                <div class="contact-text">
+                    <h3>Email</h3>
+                    <p>nadya73@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-card reveal-left">
+                <div class="contact-icon">
+                    <i class="bx bxs-phone"></i>
+                </div>
+                <div class="contact-text">
+                    <h3>Telephone / WhatsApp</h3>
+                    <p>+62 85895900217</p>
+                </div>
+            </div>
+
+            <div class="contact-card reveal-left">
+                <div class="contact-icon">
+                    <i class="bx bxs-map"></i>
+                </div>
+                <div class="contact-text">
+                    <h3>Address</h3>
+                    <p>Gresik, Jawa Timur, Indonesia</p>
+                </div>
+            </div>
+        </div>
+
+     <!-- Contact Form -->
+<div class="contact-form-box reveal-right delay-1">
+    <form action="#" id="contactForm">
+
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                placeholder="Your name..."
+            >
+            <small class="error-message"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                placeholder="email@example.com"
+            >
+            <small class="error-message"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea 
+                name="message" 
+                id="message" 
+                rows="4" 
+                placeholder="Write your message here..."
+            ></textarea>
+            <small class="error-message"></small>
+        </div>
+
+        <p id="formStatus" class="form-status"></p>
+
+        <button type="submit" class="btn">
+            <i class="bx bxs-paper-plane"></i>
+            Send Message
+        </button>
+
+    </form>
+</div>   
+</section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="social">
+            <a href="https://www.linkedin.com/in/nadya-sri-88b4112b2?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://github.com/NadyaSR" target="_blank"><i class='bx bxl-github' ></i></a>
+            <a href="https://www.instagram.com/nadya.rmdn?igsh=MWczeWEydDBmMzltbg=="><i class='bx bxl-instagram' ></i></a>
+        </div>
+
+        <p class="copyright">
+            © Nadya Sri Ramadhani - All Rights Reserved
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
